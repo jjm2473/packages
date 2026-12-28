@@ -1,5 +1,5 @@
 location = / {
-		return 302 /cgi-bin/luci/;
+		return 302 cgi-bin/luci/;
 }
 location /cgi-bin/luci {
 		index  index.html;
